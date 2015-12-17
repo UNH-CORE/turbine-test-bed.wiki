@@ -32,7 +32,7 @@ The main frame is mounted to two drag slide assemblies, each of which can measur
 
 ## Software
 
-See [[https://github.com/petebachant/TurbineDAQ|TurbineDAQ]] for a desktop GUI application used to operate the system. 
+See [TurbineDAQ](https://github.com/petebachant/TurbineDAQ) for a desktop GUI application used to operate the system. 
 
 
 ## Issues
