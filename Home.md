@@ -1,5 +1,7 @@
 Welcome to the UNH-CORE turbine test bed wiki! The turbine test bed is designed for fully-automated testing of vertical (cross-flow) axis turbines in the tow tank. Also see [[operation]].
 
+![image](https://cloud.githubusercontent.com/assets/4604869/11880629/dc0a5cde-a4cf-11e5-8292-d766b9d8a14e.png)
+
 
 ## Specifications summary
 
