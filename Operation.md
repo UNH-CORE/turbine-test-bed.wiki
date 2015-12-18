@@ -1,0 +1,95 @@
+If you'd like to use the turbine test bed or related equipment, please contact Pete Bachant or Martin Wosnik.
+
+
+## Tools needed
+
+* 8 mm, 1/4 inch drive hex key
+* Torque wrench with 70 Nm capacity---either 1/4 inch drive or adapted down to 1/4 inch
+* 1/4 inch ratchet
+* Bar clamp
+* 9/16 inch ratchet wrench or socket
+* 5 mm, 1/4 inch drive hey key
+
+
+## Parts needed
+
+* Parts needed are stored in a plastic container labeled "Turbine test bed" stored on the control platform shelves.
+
+
+## Installation
+
+_Note: This section is incomplete._
+
+
+### Mechanical
+
+[{{ :tow_tank:operation:drag_slide_mounting_distance.jpg?200| Drag slide (right) mounting distance.}}]
+
+This process should take two people about one hour to complete. Note: The tow tank beach must be installed before the tow frame can be installed.
+
+1. Install turbine in test bed frame assembly while on rolling stand.
+2. On the tow carriage, move drag slides (mounted below carriage) out to the outer edge of the carriage on the beach side by loosening the top 8 socket-head cap screws on each side with a 5 mm hex key.
+3. Home the tow axis. This will make the tow carriage stop at the limit switch. Back up the tow carriage until there is approximately 0.7-1.0m between the ends of the beach and the edge of the tow carriage.
+4. Lift frame with beach gantry hoists and move towards the carriage. (CAUTION when lifting: make sure tow frame and turbine clear tank walls, make sure lift hooks are installed so steel cables do not cross.)
+5. Lower frame and insert the 3/8-24 hex bolts through the upper clevis brackets, through the rod end at the top of the frame. 
+6. Take load off gantry hoists.
+7. Swing lower arms downward to engage with the self-clinching nuts on the frame.
+8. Insert and tighten the 3/8-16 hex bolts through the lower clevis bracket. 
+9. Slide the frame back under the carriage, towards the wavemaker, until the front edge of the front drag slide mounting plates are aligned with the mark on the carriage 80/20 members. This mark should be 24" from the beach end of the 80/20 extrusions, for reference. 
+10. Attach a bar clamp to the bottom of the 80/20 extrusions mounting the drag slides and pull them up flush against the top 80/20 extrusions attached to the tow carriage. Tighten the 8 screws on each side.
+11. Attach outer guy wires to outer linear bearings and tension by hand.
+12. Attach inner guy wires. This involves turning the cable end counter clockwise roughly 5 turns before attaching so that the torsion preload-tensions the cable as it unwinds in the clockwise direction while threading into the rod end at the drag slide.
+
+
+### Connecting instrumentation
+
+Connect torque and drag measurement instrumentation cables to the modules installed in the NI CompactDAQ according to the following table:
+
+| Sensor | NI module    | Phys. chan.  |
+|--------|--------------|--------------|
+| Torque trans. |   NI-9205   |   0   |
+| Torque arm |   NI-9237    |    0    |
+| Drag left (facing beach) |  NI-9237   |  1   |
+| Drag right (facing beach) |  NI-9237   |     2     |
+
+
+### Installing servo motor
+
+1. Turn off on-board electronics cabinet.
+2. Slowly drop motor into position such that the flexible coupling engages with the torque transducer.
+3. Insert and tighten 4 socket head cap screws with an 8 mm hex key socket on a 1/4 inch ratchet.
+4. Torque flexible coupling screws to 70 Nm to clamp onto the torque transducer shaft.
+5. Attach servo cables to motor and the beach-facing side of the on-board electronics cabinet. **Note: the connectors on the motor-ends of the cables are similar, and pin damage can occur if these are mismatched.** Power cable goes to the "MOTOR POWER" connector and feedback cable goes to the "MOTOR FEEDBACK" connector on the cabinet.
+6. Turn on the on-board electronics cabinet and restart the controller via //SPiiPlus MMI Application Studio// (on the Tow Tank PC).
+
+
+## Running
+
+### Pre-run checklist
+
+_TODO_
+
+See the [TurbineDAQ wiki](https://github.com/petebachant/TurbineDAQ/wiki) for how to operate the experiment automation software. 
+
+
+## Removal
+
+1. Turn off the on-board electronics cabinet.
+2. Disconnect the torque arm and torque transducer sensor cables. Coil up and wrap around the torque arm load cell mounting bracket.
+3. After at least 10 mins with the electronics cabinet powered-off, remove the servo cables and put these back on the shelf on the control platform.
+4. Loosen but don't remove the bottom two screws of the upper flexible servo coupling (the one torqued to 70 Nm during installation.
+5. Remove the four socket head cap screws fixing the servo gearhead to the torque arm mounting block.
+6. Pull up to remove the servo and gearhead, then place this on the small desk in the corner of the control platform.
+7. Remove all four guy wires and attach these back to the frame, as it was in storage. 
+
+
+## Torque specs
+
+* R+W curved jaw couplings: 70 Nm
+
+_TODO: Buy torque wrench before Pete leaves. Pete has been using his personal torque wrench._
+
+
+## Turbulence grid
+
+Guy wires should be clipped onto the grid the 10th row from the bottom. 
