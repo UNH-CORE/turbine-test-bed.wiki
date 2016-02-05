@@ -24,7 +24,7 @@ The turbine is loaded via a Kollmorgen AKM62Q servo motor, powered by a Kollmorg
 
 * 1.25" diameter shafts
 * 1.25" diameter stainless pillow block bearings (McMaster 3756T140)
-* R+W EKH 300 zero-backlash curved jaw couplings
+* R+W EKH EKH/300/B zero-backlash curved jaw couplings
 
 
 ## Instrumentation
