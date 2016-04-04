@@ -23,7 +23,7 @@ _Note: This section is incomplete._
 
 ### Mechanical
 
-This process should take two people about one hour to complete. Note: The tow tank beach must be installed before the tow frame can be installed.
+This process should take two people about one hour to complete. Note: The [beach](https://github.com/UNH-OE/wave-tow-tank/wiki/beach) must be installed before the tow frame can be installed.
 
 1. Install turbine in test bed frame assembly while on rolling stand.
 2. On the tow carriage, move drag slides (mounted below carriage) out to the outer edge of the carriage on the beach side by loosening the top 8 socket-head cap screws on each side with a 5 mm hex key.
