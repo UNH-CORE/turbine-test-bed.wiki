@@ -35,12 +35,13 @@ This process should take two people about one hour to complete. Note: The [beach
 8. Insert and tighten the 3/8-16 hex bolts through the lower clevis bracket. 
 9. Slide the frame back under the carriage, towards the wavemaker, until the front edge of the front drag slide mounting plates are aligned with the mark on the carriage 80/20 members. This mark should be 24" from the beach end of the 80/20 extrusions, for reference. See Figure 1 for details.
 10. Attach a bar clamp to the bottom of the 80/20 extrusions mounting the drag slides and pull them up flush against the top 80/20 extrusions attached to the tow carriage. Tighten the 8 screws on each side.
-11. Attach outer guy wires to outer linear bearings and tension by hand.
-12. Attach inner guy wires. This involves turning the cable end counter clockwise roughly 5 turns before attaching so that the torsion preload-tensions the cable as it unwinds in the clockwise direction while threading into the rod end at the drag slide.
+11. Attach outer guy wires to outer linear bearings and tension by hand. Be sure to tension uniformly so the frame remains straight.
+12. Attach inner guy wires. This involves turning the cable end counter clockwise roughly 5 turns before attaching so that the torsion preload tensions the cable as it unwinds in the clockwise direction while threading into the rod end at the drag slide.
 
 ![Drag slide (right) mounting distance](http://i.imgur.com/W5IycYU.jpg)
 
 **Figure 1:** Drag slide (right) mounting distance.
+
 
 ### Connecting instrumentation
 
@@ -56,7 +57,7 @@ Connect torque and drag measurement instrumentation cables to the modules instal
 
 ### Installing servo motor
 
-1. Turn off on-board electronics cabinet.
+1. Turn off [on-board electronics cabinet](https://github.com/UNH-OE/wave-tow-tank/wiki/Onboard-accessories) using the disconnect handle on the front of the door.
 2. Slowly drop motor into position such that the flexible coupling engages with the torque transducer.
 3. Insert and tighten 4 socket head cap screws with an 8 mm hex key socket on a 1/4 inch ratchet.
 4. Torque flexible coupling screws to 70 Nm to clamp onto the torque transducer shaft.
