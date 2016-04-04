@@ -4,7 +4,7 @@ If you'd like to use the turbine test bed or related equipment, please contact P
 ## Tools needed
 
 * 8 mm, 1/4 inch drive hex key
-* Torque wrench with 70 Nm capacity---either 1/4 inch drive or adapted down to 1/4 inch
+* Torque wrench with 70 Nm capacity—either 1/4 inch drive or adapted down to 1/4 inch
 * 1/4 inch ratchet
 * Bar clamp
 * 9/16 inch ratchet wrench or socket
