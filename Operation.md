@@ -8,7 +8,7 @@ If you'd like to use the turbine test bed or related equipment, please contact P
 * 1/4 inch ratchet
 * Bar clamp
 * 9/16 inch ratchet wrench or socket
-* 5 mm, 1/4 inch drive hey key
+* 5 mm, 1/4 inch drive hex key
 
 
 ## Parts needed
