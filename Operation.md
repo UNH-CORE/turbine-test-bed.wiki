@@ -75,7 +75,7 @@ Connect torque and drag measurement instrumentation cables to the modules instal
 4. Launch _TurbineDAQ_. See the [TurbineDAQ wiki](https://github.com/petebachant/TurbineDAQ/wiki) for more information.
 5. Select the experiment working directory using the folder icon next to the address bar. If test matrix CSVs are located in the appropriate directory, these will be loaded automatically into the test plan table.
 6. Using the icons in the _TurbineDAQ_ toolbar, check that each DAQ system (ACS motion controller, NI, and Vectrino) can acquire data. Signals will be plotted as they are acquired.
-7. Move the tow axis back to zero using the ACS SPiiPlus MMI Application Studio terminal with the command `ptp tow, 0`.
+7. Move the tow axis back to zero using the _Tow_ application or the _SPiiPlus MMI Application Studio_ terminal with the command `ptp tow, 0`.
 8. Ensure that the carriage path is clear.
 9. Switch to shakedown mode and select some conservative parameters for an initial test run, e.g., a tow speed of 0.5 m/s or so.
 10. Perform a shakedown run. If the experiment processing software has been setup correctly, the run will be processed automatically and the results printed to the terminal.
