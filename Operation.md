@@ -78,6 +78,28 @@ Connect torque and drag measurement instrumentation cables to the modules instal
 10. Perform a shakedown run. If the experiment processing software has been setup correctly, the run will be processed automatically and the results printed to the terminal.
 
 
+### Determining tank settling time
+
+In principle this should only need to be done once for each turbine.
+
+_TODO: Finish this._
+
+
+### Acquiring the "regular" performance and wake data
+
+_TODO: Finish this._
+
+
+### Acquiring tare drag data
+
+_TODO: Finish this._
+
+
+### Acquiring tare torque data
+
+_TODO: Finish this._
+
+
 ## Removal
 
 1. Turn off the on-board electronics cabinet.
