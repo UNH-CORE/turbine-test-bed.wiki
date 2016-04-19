@@ -116,8 +116,3 @@ _TODO: Finish this._
 * R+W curved jaw couplings: 70 Nm
 
 _TODO: Buy torque wrench before Pete leaves. Pete has been using his personal torque wrench._
-
-
-## Turbulence grid
-
-Guy wires should be clipped onto the grid the 10th row from the bottom. 
