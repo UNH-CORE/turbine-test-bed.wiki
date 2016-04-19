@@ -1,6 +1,3 @@
-If you'd like to use the turbine test bed or related equipment, please contact Pete Bachant or Martin Wosnik.
-
-
 ## Tools needed
 
 * 8 mm, 1/4 inch drive hex key
