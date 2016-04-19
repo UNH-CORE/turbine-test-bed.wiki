@@ -109,10 +109,3 @@ _TODO: Finish this._
 5. Remove the four socket head cap screws fixing the servo gearhead to the torque arm mounting block.
 6. Pull up to remove the servo and gearhead, then place this on the small desk in the corner of the control platform.
 7. Remove all four guy wires and attach these back to the frame, as it was in storage. 
-
-
-## Torque specs
-
-* R+W curved jaw couplings: 70 Nm
-
-_TODO: Buy torque wrench before Pete leaves. Pete has been using his personal torque wrench._
