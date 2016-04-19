@@ -90,12 +90,12 @@ _TODO: Finish this._
 _TODO: Finish this._
 
 
-### Acquiring tare drag data
+### Acquiring tare torque data
 
 _TODO: Finish this._
 
 
-### Acquiring tare torque data
+### Acquiring tare drag data
 
 _TODO: Finish this._
 
