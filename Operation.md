@@ -35,7 +35,7 @@ This process should take two people about one hour to complete. Note: The [beach
 11. Attach outer guy wires to outer linear bearings and tension by hand. Be sure to tension uniformly so the frame remains square and vertical.
 12. Attach inner guy wires. This involves turning the cable end counterclockwise roughly 5 turns before attaching so that the torsion preload tensions the cable as it unwinds in the clockwise direction while threading into the rod end at the drag slide.
 
-![Drag slide (right) mounting distance](http://i.imgur.com/W5IycYU.jpg)
+![Drag slide (right) mounting distance.](http://i.imgur.com/W5IycYU.jpg)
 
 **Figure 1:** Drag slide (right) mounting distance.
 
