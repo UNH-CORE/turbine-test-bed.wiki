@@ -80,12 +80,10 @@ Connect torque and drag measurement instrumentation cables to the modules instal
 
 ### Determining tank settling time
 
-In principle this should only need to be done once for each turbine.
-
-_TODO: Finish this._
+Before undertaking regular performance and wake measurement runs, tank settling times should be established. In principle this should only need to be done once for each turbine. _TurbineDAQ_ is setup to perform "settling runs," listed in a `Settling.csv` test matrix section file, where a turbine is towed and returned to the control platform. The Vectrino will then acquire wake data for an extended period of time. This data can then be inspected manually to determine when mean and turbulence quantities have decayed to an acceptable threshold. After determining a settling time (in seconds) for each speed, _TurbineDAQ_ will automatically read these values from the `Config/settling_times.csv` file. For an example, see [`Settling.csv` from the RM2 tow tank experiment repository](https://github.com/UNH-CORE/RM2-tow-tank/blob/master/Config/settling_times.csv).
 
 
-### Acquiring the "regular" performance and wake data
+### Acquiring the performance and wake data
 
 _TODO: Finish this._
 
