@@ -26,10 +26,10 @@ This process should take two people about one hour to complete. Note: The [beach
 2. On the tow carriage, move drag slides (mounted below carriage) out to the outer edge of the carriage on the beach side by loosening the top 8 socket-head cap screws on each side with a 5 mm hex key.
 3. Home the tow axis. This will make the tow carriage stop at the limit switch. Back up the tow carriage until there is approximately 0.7–1.0 m between the ends of the beach and the edge of the tow carriage.
 4. Lift frame with beach gantry hoists and move towards the carriage. **CAUTION**: When lifting, make sure tow frame and turbine clear tank walls, make sure lift hooks are installed such that steel cables do not cross.
-5. Lower frame and insert the 3/8-24 hex bolts through the upper clevis brackets, through the rod end at the top of the frame. Tighten these by hand. 
+5. Lower frame and insert the 3/8-24 hex bolts through the upper clevis brackets, through the rod end at the top of the frame. Tighten these by hand.
 6. Take load off gantry hoists.
 7. Swing lower arms downward to engage with the self-clinching nuts on the frame.
-8. Insert and tighten the 3/8-16 hex bolts through the lower clevis bracket. 
+8. Insert and tighten the 3/8-16 hex bolts through the lower clevis bracket.
 9. Slide the frame back under the carriage, towards the wavemaker, until the front edge of the front drag slide mounting plates are aligned with the mark on the carriage 80/20 members. This mark should be 24" from the beach end of the 80/20 extrusions, for reference. See Figure 1 for details.
 10. Attach a bar clamp to the bottom of the 80/20 extrusions mounting the drag slides and pull them up flush against the top 80/20 extrusions attached to the tow carriage. Tighten the 8 screws on each side.
 11. Attach outer guy wires to outer linear bearings and tension by hand. Be sure to tension uniformly so the frame remains square and vertical.
@@ -66,6 +66,7 @@ Connect torque and drag measurement instrumentation cables to the modules instal
 
 ### Pre-run checklist
 
+1. Check that the tank depth is 2.44 m and fill or drain as necessary.
 1. Home tow axis. This should have been done as part of the installation process, but must be repeated each time the controller is restarted, e.g., when starting a new day of runs.
 2. With the turbine axis disabled, rotate turbine by hand to an azimuthal angle of zero, then home the turbine axis.
 3. Ensure the NI DAQ and Vectrino are powered on.
@@ -76,6 +77,18 @@ Connect torque and drag measurement instrumentation cables to the modules instal
 8. Ensure that the carriage path is clear.
 9. Switch to shakedown mode and select some conservative parameters for an initial test run, e.g., a tow speed of 0.5 m/s or so.
 10. Perform a shakedown run. If the experiment processing software has been setup correctly, the run will be processed automatically and the results printed to the terminal.
+
+
+### Seeding the tank
+
+Note: This is only necessary if taking velocity measurements with the Vectrino.
+
+1. Mix approximately 1 cup of 11 micron mean diameter hollow glass spheres with approximately 1 gallon of water.
+2. Using the _Tow_ application, turn on the jog pendant.
+2. While on board the carriage, jog to the beach end of the tank.
+3. Jog the tank slowly towards the wavemaker, pouring the seeding mixture into the center (cross-stream direction) of the tank.
+4. Return to the control platform and perform a couple turbine tows at ~1 m/s, either as a _TurbineDAQ_ shakedown run, or using one of the motion control buffers via _SPiiPlus MMI Application Studio_.
+5. Using the Nortek _Vectrino Plus_ application or the _TurbineDAQ_ Vectrino monitoring feature, sample velocity data and observe the signal-to-noise ratio (SNR) and correlation values. Continue adding seeding and mixing until the SNR reaches approximately 12 dB. Note that the YZ traverse axes should be disabled while the Vectrino is sampling.
 
 
 ### Determining tank settling time
@@ -106,4 +119,4 @@ _TODO: Finish this._
 4. Loosen but don't remove the bottom two screws of the upper flexible servo coupling (the one torqued to 70 Nm during installation.
 5. Remove the four socket head cap screws fixing the servo gearhead to the torque arm mounting block.
 6. Pull up to remove the servo and gearhead, then place this on the small desk in the corner of the control platform.
-7. Remove all four guy wires and attach these back to the frame, as it was in storage. 
+7. Remove all four guy wires and attach these back to the frame, as it was in storage.
