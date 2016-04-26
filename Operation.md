@@ -34,6 +34,7 @@ This process should take two people about one hour to complete. Note: The [beach
 10. Attach a bar clamp to the bottom of the 80/20 extrusions mounting the drag slides and pull them up flush against the top 80/20 extrusions attached to the tow carriage. Tighten the 8 screws on each side.
 11. Attach outer guy wires to outer linear bearings and tension by hand. Be sure to tension uniformly so the frame remains square and vertical.
 12. Attach inner guy wires. This involves turning the cable end counterclockwise roughly 5 turns before attaching so that the torsion preload tensions the cable as it unwinds in the clockwise direction while threading into the rod end at the drag slide.
+13. If taking wake measurements [install the YZ traverse](https://github.com/UNH-OE/wave-tow-tank/wiki/YZ-traverse-operation).
 
 ![Drag slide (right) mounting distance.](http://i.imgur.com/W5IycYU.jpg)
 
