@@ -60,7 +60,7 @@ Connect torque and drag measurement instrumentation cables to the modules instal
 3. Insert and tighten 4 socket head cap screws with an 8 mm hex key socket on a 1/4 inch ratchet.
 4. Torque flexible coupling screws to 70 Nm to clamp onto the torque transducer shaft.
 5. Attach servo cables to motor and the beach-facing side of the on-board electronics cabinet. **Note: the connectors on the motor-ends of the cables are similar, and pin damage can occur if these are mismatched.** Power cable goes to the "MOTOR POWER" connector and feedback cable goes to the "MOTOR FEEDBACK" connector on the cabinet.
-6. Turn on the on-board electronics cabinet and restart the controller via _SPiiPlus MMI Application Studio_ (on the Tow Tank PC).
+6. Turn on the on-board electronics cabinet and restart the controller via SPiiPlus MMI Application Studio (on the Tow Tank PC).
 
 
 ## Running
@@ -71,10 +71,10 @@ Connect torque and drag measurement instrumentation cables to the modules instal
 1. Home tow axis. This should have been done as part of the installation process, but must be repeated each time the controller is restarted, e.g., when starting a new day of runs.
 2. With the turbine axis disabled, rotate turbine by hand to an azimuthal angle of zero, then home the turbine axis.
 3. Ensure the NI DAQ and Vectrino are powered on.
-4. Launch _TurbineDAQ_. See the [TurbineDAQ wiki](https://github.com/petebachant/TurbineDAQ/wiki) for more information.
+4. Launch the TurbineDAQ application. See the [TurbineDAQ wiki](https://github.com/petebachant/TurbineDAQ/wiki) for more information.
 5. Select the experiment working directory using the folder icon next to the address bar. If test matrix CSVs are located in the appropriate directory, these will be loaded automatically into the test plan table.
-6. Using the icons in the _TurbineDAQ_ toolbar, check that each DAQ system (ACS motion controller, NI, and Vectrino) can acquire data. Signals will be plotted as they are acquired.
-7. Move the tow axis back to zero using the _Tow_ application or the _SPiiPlus MMI Application Studio_ terminal with the command `ptp tow, 0`.
+6. Using the icons in the TurbineDAQ toolbar, check that each DAQ system (ACS motion controller, NI, and Vectrino) can acquire data. Signals will be plotted as they are acquired.
+7. Move the tow axis back to zero using the Tow application or the SPiiPlus MMI Application Studio terminal with the command `ptp tow, 0`.
 8. Ensure that the carriage path is clear.
 9. Switch to shakedown mode and select some conservative parameters for an initial test run, e.g., a tow speed of 0.5 m/s or so.
 10. Perform a shakedown run. If the experiment processing software has been setup correctly, the run will be processed automatically and the results printed to the terminal.
@@ -85,16 +85,16 @@ Connect torque and drag measurement instrumentation cables to the modules instal
 Note: This is only necessary if taking velocity measurements with the Vectrino.
 
 1. Mix approximately 1 cup of 11 micron mean diameter hollow glass spheres with approximately 1 gallon of water.
-2. Using the _Tow_ application, turn on the jog pendant.
+2. Using the Tow application, turn on the jog pendant.
 2. While on board the carriage, jog to the beach end of the tank.
 3. Jog the tank slowly towards the wavemaker, pouring the seeding mixture into the center (cross-stream direction) of the tank.
-4. Return to the control platform and perform a couple turbine tows at ~1 m/s, either as a _TurbineDAQ_ shakedown run, or using one of the motion control buffers via _SPiiPlus MMI Application Studio_.
-5. Using the Nortek _Vectrino Plus_ application or the _TurbineDAQ_ Vectrino monitoring feature, sample velocity data and observe the signal-to-noise ratio (SNR) and correlation values. Continue adding seeding and mixing until the SNR reaches approximately 12 dB. Note that the YZ traverse axes should be disabled while the Vectrino is sampling.
+4. Return to the control platform and perform a couple turbine tows at ~1 m/s, either as a TurbineDAQ shakedown run, or using one of the motion control buffers via SPiiPlus MMI Application Studio.
+5. Using the Nortek Vectrino Plus application or the TurbineDAQ Vectrino monitoring feature, sample velocity data and observe the signal-to-noise ratio (SNR) and correlation values. Continue adding seeding and mixing until the SNR reaches approximately 12 dB. Note that the YZ traverse axes should be disabled while the Vectrino is sampling.
 
 
 ### Determining tank settling time
 
-Before undertaking regular performance and wake measurement runs, tank settling times should be established. In principle this should only need to be done once for each turbine. _TurbineDAQ_ is setup to perform "settling runs," the test matrix for which is tabulated in `Config/Test plan/Settling.csv`, where a turbine is towed and returned to the control platform. The Vectrino will then acquire wake data for an extended period of time. This data can then be inspected manually to determine when mean and turbulence quantities have decayed below an acceptable threshold. After determining a settling time (in seconds) for each speed, _TurbineDAQ_ will automatically read these values from the `Config/settling_times.csv` file. For an example, see [`Settling.csv` from the RM2 tow tank experiment repository](https://github.com/UNH-CORE/RM2-tow-tank/blob/master/Config/settling_times.csv).
+Before undertaking regular performance and wake measurement runs, tank settling times should be established. In principle this should only need to be done once for each turbine. TurbineDAQ is setup to perform "settling runs," the test matrix for which is tabulated in `Config/Test plan/Settling.csv`, where a turbine is towed and returned to the control platform. The Vectrino will then acquire wake data for an extended period of time. This data can then be inspected manually to determine when mean and turbulence quantities have decayed below an acceptable threshold. After determining a settling time (in seconds) for each speed, TurbineDAQ will automatically read these values from the `Config/settling_times.csv` file. For an example, see [`Settling.csv` from the RM2 tow tank experiment repository](https://github.com/UNH-CORE/RM2-tow-tank/blob/master/Config/settling_times.csv).
 
 
 ### Acquiring the performance and wake data
