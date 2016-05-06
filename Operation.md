@@ -48,12 +48,12 @@ Connect torque and drag measurement instrumentation cables to the modules instal
 
 ### Installing servo motor
 
-1. Turn off [on-board electronics cabinet](https://github.com/UNH-OE/wave-tow-tank/wiki/Onboard-accessories) using the disconnect handle on the front of the door.
+1. Turn off the [onboard electronics cabinet](https://github.com/UNH-OE/wave-tow-tank/wiki/Onboard-accessories) using the disconnect handle on the front of the door.
 2. Slowly drop motor into position such that the flexible coupling engages with the torque transducer.
 3. Insert and tighten 4 socket head cap screws with an 8 mm hex key socket on a 1/4 inch ratchet.
 4. Torque flexible coupling screws to 70 Nm to clamp onto the torque transducer shaft.
-5. Attach servo cables to motor and the beach-facing side of the on-board electronics cabinet. **Note: the connectors on the motor-ends of the cables are similar, and pin damage can occur if these are mismatched.** Power cable goes to the "MOTOR POWER" connector and feedback cable goes to the "MOTOR FEEDBACK" connector on the cabinet.
-6. Turn on the on-board electronics cabinet and restart the controller via SPiiPlus MMI Application Studio (on the Tow Tank PC).
+5. Attach servo cables to motor and the beach-facing side of the onboard electronics cabinet. **Note: the connectors on the motor-ends of the cables are similar, and pin damage can occur if these are mismatched.** Power cable goes to the "MOTOR POWER" connector and feedback cable goes to the "MOTOR FEEDBACK" connector on the cabinet.
+6. Turn on the onboard electronics cabinet and restart the controller via SPiiPlus MMI Application Studio (on the Tow Tank PC).
 
 
 ## Running
@@ -117,7 +117,7 @@ If test matrix sections have been loaded properly, and settling times have been 
 
 ## Removal
 
-1. Turn off the on-board electronics cabinet.
+1. Turn off the onboard electronics cabinet.
 2. Disconnect the torque arm and torque transducer sensor cables. Coil up and wrap around the torque arm load cell mounting bracket.
 3. After at least 10 mins with the electronics cabinet powered-off, remove the servo cables and put these back on the shelf on the control platform.
 4. Loosen but don't remove the bottom two screws of the upper flexible servo coupling (the one torqued to 70 Nm during installation.
