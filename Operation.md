@@ -62,9 +62,10 @@ Connect torque and drag measurement instrumentation cables to the modules instal
 
 1. Check that the tank depth is 2.44 m and fill or drain as necessary.
 1. Home tow axis. This should have been done as part of the installation process, but must be repeated each time the controller is restarted, e.g., when starting a new day of runs.
-2. With the turbine axis disabled, rotate turbine by hand to an azimuthal angle of zero, then home the turbine axis.
-3. Ensure the NI DAQ and Vectrino are powered on.
 4. Launch the TurbineDAQ application. See the [TurbineDAQ wiki](https://github.com/petebachant/TurbineDAQ/wiki) for more information.
+2. With the turbine axis disabled, rotate turbine by hand to an azimuthal angle of zero, then home the turbine axis from the TurbineDAQ "Homing" menu.
+3. If taking Vectrino measurements, home the y- and z- axes from the TurbineDAQ "Homing" menu.
+3. Ensure the NI DAQ and Vectrino (if applicable) are powered on.
 5. Select the experiment working directory using the folder icon next to the address bar. If test matrix CSVs are located in the appropriate directory, these will be loaded automatically into the test plan table.
 6. Using the icons in the TurbineDAQ toolbar, check that each DAQ system (ACS motion controller, NI, and Vectrino) can acquire data. Signals will be plotted as they are acquired.
 7. Move the tow axis back to zero using the Tow application or the SPiiPlus MMI Application Studio terminal with the command `ptp tow, 0`.
@@ -90,19 +91,28 @@ Note: This is only necessary if taking velocity measurements with the Vectrino.
 Before undertaking regular performance and wake measurement runs, tank settling times should be established. In principle this should only need to be done once for each turbine. TurbineDAQ is setup to perform "settling runs," the test matrix for which is tabulated in `Config/Test plan/Settling.csv`, where a turbine is towed and returned to the control platform. The Vectrino will then acquire wake data for an extended period of time. This data can then be inspected manually to determine when mean and turbulence quantities have decayed below an acceptable threshold. After determining a settling time (in seconds) for each speed, TurbineDAQ will automatically read these values from the `Config/settling_times.csv` file. For an example, see [`Settling.csv` from the RM2 tow tank experiment repository](https://github.com/UNH-CORE/RM2-tow-tank/blob/master/Config/settling_times.csv).
 
 
-### Acquiring the performance and wake data
+### Acquiring performance and wake data
 
-_TODO: Finish this._
+If test matrix sections have been loaded properly, and settling times have been tabulated in the correct file, pressing the "play" icon in the TurbineDAQ toolbar with the "Test Plan" tab visible will start the next unfinished run in the table. So long as the "play" button is depressed, TurbineDAQ will continue executing runs, idling in between according the specified settling times.
 
 
 ### Acquiring tare torque data
 
-_TODO: Finish this._
+1. Move the carriage to the beach end of the tank near the gantry hoists.
+2. Remove the turbine and mounting frame from the carriage. See below for removal instructions.
+3. With the frame suspended out of the water by the gantry hoists, remove the turbine blades.
+4. Reinstall the servo motor and cables (note that the onboard electronics cabinet should be turned off whenever plugging or unplugging cables).
+5. Switch to the `Tare torque` test matrix section from the "Test Plan" tab in TurbineDAQ.
+6. Ensure the turbine shaft is free to rotate, and press the "play" icon in the TurbineDAQ toolbar. Similar to the standard performance and wake measurement runs, the table will be executed automatically.
 
 
 ### Acquiring tare drag data
 
-_TODO: Finish this._
+1. After acquiring tare torque data (see above), remove the turbine shaft from the frame.
+2. Remove the servo motor and place back at the control platform. Note that the ACS motion controller will need to be restarted after turning the onboard electronics cabinet on/off.
+3. Reinstall the turbine mounting frame under the carriage and attach all four guy wires.
+4. Switch to the `Tare drag` test matrix section from the "Test plan" tab in TurbineDAQ.
+6. Ensure the carriage path is clear, and press the "play" icon in the TurbineDAQ toolbar. The table of tare drag runs will then be executed automatically.
 
 
 ## Removal
