@@ -52,7 +52,7 @@ Connect torque and drag measurement instrumentation cables to the modules instal
 2. Slowly drop motor into position such that the flexible coupling engages with the torque transducer.
 3. Insert and tighten 4 socket head cap screws with an 8 mm hex key socket on a 1/4 inch ratchet.
 4. Torque flexible coupling screws to 70 Nm to clamp onto the torque transducer shaft.
-5. Attach servo cables to motor and the beach-facing side of the onboard electronics cabinet. **Note: the connectors on the motor-ends of the cables are similar, and pin damage can occur if these are mismatched.** Power cable goes to the "MOTOR POWER" connector and feedback cable goes to the "MOTOR FEEDBACK" connector on the cabinet.
+5. Attach servo cables to motor and the beach-facing side of the onboard electronics cabinet. **Note: the connectors on the motor-ends of the cables are similar, and pin damage can occur if these are mismatched.** The power cable mates to the "MOTOR POWER" connector and feedback cable mates to the "MOTOR FEEDBACK" connector on the cabinet.
 6. Turn on the onboard electronics cabinet and restart the controller via SPiiPlus MMI Application Studio (on the Tow Tank PC).
 
 
