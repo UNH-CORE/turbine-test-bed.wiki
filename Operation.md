@@ -15,18 +15,18 @@
 
 This process should take two people about one hour to complete. Note: The [beach](https://github.com/UNH-OE/wave-tow-tank/wiki/beach) must be installed before the tow frame can be installed.
 
-1. Install turbine in test bed frame assembly while on rolling stand.
+1. Install turbine in test bed frame assembly while on its rolling stand.
 2. On the tow carriage, move drag slides (mounted below carriage) out to the outer edge of the carriage on the beach side by loosening the top 8 socket-head cap screws on each side with a 5 mm hex key.
 3. Home the tow axis. This will make the tow carriage stop at the limit switch. Back up the tow carriage until there is approximately 0.7–1.0 m between the ends of the beach and the edge of the tow carriage.
 4. Lift frame with beach gantry hoists and move towards the carriage. **CAUTION**: When lifting, make sure tow frame and turbine clear tank walls, make sure lift hooks are installed such that steel cables do not cross.
 5. Lower frame and insert the 3/8-24 hex bolts through the upper clevis brackets, through the rod end at the top of the frame. Tighten these by hand.
 6. Take load off gantry hoists.
-7. Swing lower arms downward to engage with the self-clinching nuts on the frame.
-8. Insert and tighten the 3/8-16 hex bolts through the lower clevis bracket.
-9. Slide the frame back under the carriage, towards the wavemaker, until the front edge of the front drag slide mounting plates are aligned with the mark on the carriage 80/20 members. This mark should be 24" from the beach end of the 80/20 extrusions, for reference. See Figure 1 for details.
-10. Attach a bar clamp to the bottom of the 80/20 extrusions mounting the drag slides and pull them up flush against the top 80/20 extrusions attached to the tow carriage. Tighten the 8 screws on each side.
+7. Swing lower drag slide arms downward to engage with the self-clinching nuts on the vertical foil sections of the main frame.
+8. Insert and tighten the 3/8-16 hex bolts through the lower clevis bracket and the self-clinching nuts.
+9. Slide the frame back under the carriage, towards the wavemaker, until the front edge of the front drag slide mounting plates are aligned with the mark on the carriage's 80/20 members. This mark should be 24" from the beach end of the 80/20 extrusions, for reference. See Figure 1 for details.
+10. Attach a bar clamp to the bottom of the 80/20 extrusions mounting the drag slides and pull them up flush against the top 80/20 extrusions attached to the tow carriage. Tighten the 8 screws on each side using a 5 mm hex key.
 11. Attach outer guy wires to outer linear bearings and tension by hand. Be sure to tension uniformly so the frame remains square and vertical.
-12. Attach inner guy wires. This involves turning the cable end counterclockwise roughly 5 turns before attaching so that the torsion preload tensions the cable as it unwinds in the clockwise direction while threading into the rod end at the drag slide.
+12. Attach inner guy wires. This involves turning the cable end counterclockwise roughly 5 turns before engaging the threads so that the torsion preload tensions the cable as it unwinds in the clockwise direction while threading into the rod end at the drag slide.
 13. If taking wake measurements [install the YZ traverse](https://github.com/UNH-OE/wave-tow-tank/wiki/YZ-traverse-operation).
 
 ![Drag slide (right) mounting distance.](http://i.imgur.com/W5IycYU.jpg)
